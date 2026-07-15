@@ -1,0 +1,18 @@
+# Frontend
+codesync-frontend/node_modules/
+codesync-frontend/dist/
+
+# Backend
+codesync-backend/target/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
